@@ -16,7 +16,9 @@ InteractiveVRFilm builds upon previous Unity-based interactive filmmaking resear
 
 The project aims to bridge traditional filmmaking and interactive virtual environments, allowing viewers to influence narrative progression through decisions made within VR.
 
+\## Planned idea
 
+<img width="1584" height="672" alt="image" src="https://github.com/user-attachments/assets/114fb2b4-dd93-4e6a-b372-4b074fa5e81f" />
 
 \## Planned Features
 
