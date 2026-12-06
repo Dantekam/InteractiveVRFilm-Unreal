@@ -1,0 +1,48 @@
+# Unreal Engine generated files
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Plugin generated files
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.userprefs
+
+# Build and packaging output
+/Builds/
+/Packaged/
+/StagedBuilds/
+*.apk
+*.aab
+*.ipa
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Local environment and credentials
+.env
+.env.local
+
+# Raw production media
+/RawMedia/
+/FilmSource/
+/CaptureData/
